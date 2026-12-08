@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neon Kickoff — 3v3 Arcade Soccer</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; padding: 0; background: #05081a; height: 100%; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: system-ui, sans-serif; }
+  canvas { width: min(1280px, 100vw); height: auto; max-height: calc(100vh - 40px); display: block; background: #0a1128; }
+  #status { color: #94a3b8; font-size: 13px; margin-top: 10px; text-align: center; max-width: 1280px; }
+  noscript { color: #f8fafc; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Neon Kickoff soccer game"></canvas>
+<p id="status" aria-live="polite">Neon Kickoff. Press Enter or click to start.</p>
+<noscript>Neon Kickoff needs JavaScript to play.</noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
